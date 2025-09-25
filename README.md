@@ -1,6 +1,8 @@
 # Dashboard Design Document
+
 ## Objective
-Design an interactive dashboard for business stakeholders to monitor sales performance, profitability, and growth trends, enabling data-driven decision-making.
+Design an interactive dashboard for business stakeholders to monitor sales performance, profitability, and growth trends, enabling data-driven decision-making.  
+
 ---
 ## Deliverables
 - **Interactive Dashboard** (`.pbix` / `.twbx`)  
